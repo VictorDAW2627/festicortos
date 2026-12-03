@@ -7,7 +7,7 @@
 <h2>{{ $corto["titulo"] }}</h2>
 <div class="autor">{{ $corto["director"] }}</div>
 <p>{{ $corto["sinapsis"] }}</p>
-<a href="{{ route("corto") }}" class="btn">Detalles</a>
+<a href="{{ route("corto", $corto["id"]) }}" class="btn">Detalles</a>
 </article>
 @empty
 <p>No se han encontrado cortos</p>

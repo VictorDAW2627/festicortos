@@ -96,8 +96,10 @@ et dolore magna aliqua.'
         ]
     ];
 
-    if (in_array($id, $cortos)) {
-        return view('corto');
+    foreach ($cortos as $corto) {
+        if ($corto["id"]==$id) {
+            return view('corto', compact("corto"));
+        }
     }
 })->where("id", "[0-9]+")
 ->name("corto");
